@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: '143',
+    slug: 'ai-automation-for-specialty-running-stores-outdoor-gear-shops',
+    title: 'AI Automation for Specialty Running Stores and Independent Outdoor Gear Shops: What It Actually Does',
+    excerpt: 'Specialty running stores lose January clients to big-box gyms because they don\'t run December campaigns. The stores that dominate January set it up right now — not by waiting for the resolution crowd to walk in.',
+    category: 'Industry Deep Dives',
+    readTime: '7 min read',
+    date: 'November 30, 2026',
+    gradient: 'from-emerald-500/15 via-emerald-500/5 to-transparent',
+  },
+  {
     id: '142',
     slug: 'ai-automation-for-independent-bookstores',
     title: 'AI Automation for Independent Bookstores: What It Actually Does',
