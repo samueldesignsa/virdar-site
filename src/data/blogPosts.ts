@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: '144',
+    slug: 'ai-automation-for-nutritionists-registered-dietitians',
+    title: 'AI Automation for Nutritionists and Registered Dietitians: What It Actually Does',
+    excerpt: 'Nutritionists lose half their January bookings every year because they don\'t reach prospective clients in December — when those clients are actively thinking about it. The practices that enter January fully booked ran one campaign in the last two weeks of December.',
+    category: 'Industry Deep Dives',
+    readTime: '7 min read',
+    date: 'December 1, 2026',
+    gradient: 'from-violet-500/15 via-violet-500/5 to-transparent',
+  },
+  {
     id: '143',
     slug: 'ai-automation-for-specialty-running-stores-outdoor-gear-shops',
     title: 'AI Automation for Specialty Running Stores and Independent Outdoor Gear Shops: What It Actually Does',
