@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: '145',
+    slug: 'ai-automation-for-yoga-studios-pilates-studios',
+    title: 'AI Automation for Yoga Studios and Pilates Studios: What It Actually Does',
+    excerpt: 'Yoga and pilates studios lose most of their January resolution members before February because they don\'t build January in December. The studios that start the new year at capacity presold memberships before December 20.',
+    category: 'Industry Deep Dives',
+    readTime: '7 min read',
+    date: 'December 2, 2026',
+    gradient: 'from-pink-500/15 via-pink-500/5 to-transparent',
+  },
+  {
     id: '144',
     slug: 'ai-automation-for-nutritionists-registered-dietitians',
     title: 'AI Automation for Nutritionists and Registered Dietitians: What It Actually Does',
