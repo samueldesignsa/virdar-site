@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: '146',
+    slug: 'ai-automation-for-med-spas',
+    title: 'AI Automation for Med Spas: What It Actually Does',
+    excerpt: 'Med spas lose revenue to cold leads, lapsed clients, and gift card campaigns that never happen. December is the highest-revenue month for med spas that run it right — and the most wasted month for those that don\'t.',
+    category: 'Industry Deep Dives',
+    readTime: '7 min read',
+    date: 'December 3, 2026',
+    gradient: 'from-rose-500/15 via-rose-500/5 to-transparent',
+  },
+  {
     id: '145',
     slug: 'ai-automation-for-yoga-studios-pilates-studios',
     title: 'AI Automation for Yoga Studios and Pilates Studios: What It Actually Does',
