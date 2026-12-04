@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: '147',
+    slug: 'ai-automation-for-mens-health-clinics',
+    title: 'AI Automation for Men\'s Health Clinics: What It Actually Does',
+    excerpt: 'Men\'s health clinics lose December revenue to FSA dollars that expire unclaimed, lapsed patients nobody reactivates, and consultations that go cold before the first prescription. The window closes December 31.',
+    category: 'Industry Deep Dives',
+    readTime: '7 min read',
+    date: 'December 4, 2026',
+    gradient: 'from-blue-500/15 via-blue-500/5 to-transparent',
+  },
+  {
     id: '146',
     slug: 'ai-automation-for-med-spas',
     title: 'AI Automation for Med Spas: What It Actually Does',
