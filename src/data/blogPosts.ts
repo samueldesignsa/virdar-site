@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: '148',
+    slug: 'ai-automation-for-plastic-surgery-cosmetic-surgery-practices',
+    title: 'AI Automation for Plastic Surgery and Cosmetic Surgery Practices: What It Actually Does',
+    excerpt: 'Plastic surgery practices lose December revenue to consultations that go cold, FSA dollars that expire unclaimed, and a holiday recovery window nobody is marketing. The book-now, recover-over-the-holidays window closes December 20.',
+    category: 'Industry Deep Dives',
+    readTime: '7 min read',
+    date: 'December 7, 2026',
+    gradient: 'from-fuchsia-500/15 via-fuchsia-500/5 to-transparent',
+  },
+  {
     id: '147',
     slug: 'ai-automation-for-mens-health-clinics',
     title: 'AI Automation for Men\'s Health Clinics: What It Actually Does',
