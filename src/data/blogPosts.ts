@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: '149',
+    slug: 'ai-automation-for-interior-designers-home-staging-businesses',
+    title: 'AI Automation for Interior Designers and Home Staging Businesses: What It Actually Does',
+    excerpt: 'Interior designers lose January projects to competitors who reached the client first in December. The spring real estate market is 90 days out. The decisions are being made right now.',
+    category: 'Industry Deep Dives',
+    readTime: '7 min read',
+    date: 'December 8, 2026',
+    gradient: 'from-amber-500/15 via-amber-500/5 to-transparent',
+  },
+  {
     id: '148',
     slug: 'ai-automation-for-plastic-surgery-cosmetic-surgery-practices',
     title: 'AI Automation for Plastic Surgery and Cosmetic Surgery Practices: What It Actually Does',
