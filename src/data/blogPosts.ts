@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: '150',
+    slug: 'ai-automation-for-pet-grooming-boarding-businesses',
+    title: 'AI Automation for Pet Grooming and Boarding Businesses: What It Actually Does',
+    excerpt: 'Pet grooming and boarding businesses lose December revenue to full booking slots no one marketed, gift cards no one sold, and new puppy owners no one reached. December is the most valuable month of the year for pet services — if you have a system.',
+    category: 'Industry Deep Dives',
+    readTime: '7 min read',
+    date: 'December 9, 2026',
+    gradient: 'from-emerald-500/15 via-emerald-500/5 to-transparent',
+  },
+  {
     id: '149',
     slug: 'ai-automation-for-interior-designers-home-staging-businesses',
     title: 'AI Automation for Interior Designers and Home Staging Businesses: What It Actually Does',
