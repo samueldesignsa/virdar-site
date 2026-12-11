@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: '151',
+    slug: 'ai-automation-for-dental-practices',
+    title: 'AI Automation for Dental Practices: What It Actually Does',
+    excerpt: 'Dental practices lose December revenue to unspent benefits that expire December 31, treatment plans patients delayed, and a holiday gap window nobody books. FSA balances and year-end deductibles disappear in 20 days.',
+    category: 'Industry Deep Dives',
+    readTime: '7 min read',
+    date: 'December 11, 2026',
+    gradient: 'from-sky-500/15 via-sky-500/5 to-transparent',
+  },
+  {
     id: '150',
     slug: 'ai-automation-for-pet-grooming-boarding-businesses',
     title: 'AI Automation for Pet Grooming and Boarding Businesses: What It Actually Does',
