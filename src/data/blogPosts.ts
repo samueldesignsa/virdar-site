@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: '152',
+    slug: 'ai-automation-for-medical-weight-loss-clinics',
+    title: 'AI Automation for Medical Weight Loss Clinics: What It Actually Does',
+    excerpt: 'Medical weight loss clinics lose January clients to competitors who reached them in December. The patients deciding to start GLP-1 programs in January are making that decision right now — not on January 1. The window to capture them closes December 20.',
+    category: 'Industry Deep Dives',
+    readTime: '7 min read',
+    date: 'December 14, 2026',
+    gradient: 'from-violet-500/15 via-violet-500/5 to-transparent',
+  },
+  {
     id: '151',
     slug: 'ai-automation-for-dental-practices',
     title: 'AI Automation for Dental Practices: What It Actually Does',
