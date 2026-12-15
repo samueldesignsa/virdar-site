@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: '153',
+    slug: 'ai-automation-for-physical-therapy-clinics',
+    title: 'AI Automation for Physical Therapy Clinics: What It Actually Does',
+    excerpt: 'Physical therapy clinics lose December revenue to insurance authorizations that expire December 31, deductibles patients have met and don\'t know about, FSA dollars nobody reminded them to use, and lapsed patients mid-protocol who stopped temporarily and never came back.',
+    category: 'Industry Deep Dives',
+    readTime: '7 min read',
+    date: 'December 15, 2026',
+    gradient: 'from-teal-500/15 via-teal-500/5 to-transparent',
+  },
+  {
     id: '152',
     slug: 'ai-automation-for-medical-weight-loss-clinics',
     title: 'AI Automation for Medical Weight Loss Clinics: What It Actually Does',
