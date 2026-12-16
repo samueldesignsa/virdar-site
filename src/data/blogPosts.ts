@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: '154',
+    slug: 'ai-automation-for-womens-health-clinics-obgyn-practices',
+    title: 'AI Automation for Women\'s Health Clinics and OB/GYN Practices: What It Actually Does',
+    excerpt: 'Women\'s health clinics lose December revenue to annual wellness exams that expire unclaimed, deductibles patients don\'t know they\'ve met, FSA funds nobody reminded them to use, and lapsed patients who are overdue but haven\'t been asked to come back.',
+    category: 'Industry Deep Dives',
+    readTime: '7 min read',
+    date: 'December 16, 2026',
+    gradient: 'from-orange-500/15 via-orange-500/5 to-transparent',
+  },
+  {
     id: '153',
     slug: 'ai-automation-for-physical-therapy-clinics',
     title: 'AI Automation for Physical Therapy Clinics: What It Actually Does',
