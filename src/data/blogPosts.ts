@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: '155',
+    slug: 'ai-automation-for-mental-health-therapy-counseling-practices',
+    title: 'AI Automation for Mental Health and Therapy Practices: What It Actually Does',
+    excerpt: 'Mental health and therapy practices lose December revenue to deductibles patients have met and don\'t know about, FSA funds expiring December 31, January new patients deciding right now, and lapsed patients nobody has thought to ask back.',
+    category: 'Industry Deep Dives',
+    readTime: '7 min read',
+    date: 'December 17, 2026',
+    gradient: 'from-rose-500/15 via-rose-500/5 to-transparent',
+  },
+  {
     id: '154',
     slug: 'ai-automation-for-womens-health-clinics-obgyn-practices',
     title: 'AI Automation for Women\'s Health Clinics and OB/GYN Practices: What It Actually Does',
